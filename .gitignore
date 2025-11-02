@@ -1,0 +1,50 @@
+# Generic simulation / synthesis temp files
+*.vcd
+*.wlf
+*.asdb
+*.awdb
+*.log
+*.jou
+*.str
+*.bak
+*.ini
+*.vstf
+*.ucdb
+*.db
+*.wdb
+
+# Simulation and build folders
+work/
+sim/
+.runs/
+.cache/
+.hw/
+.ip_user_files/
+.build/
+.gen/
+
+# Vivado / Xilinx
+*.xpr
+*.dcp
+*.xci
+*.cache
+*.hw
+*.xilinx
+
+# ModelSim/Questa
+transcript
+modelsim.ini
+vsim.wlf
+*.wlf
+
+# Editor / OS
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+*.tmp
+
+# Archives
+*.zip
+*.tar
+*.gz
