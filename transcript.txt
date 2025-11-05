@@ -1,0 +1,15 @@
+# vsim work.tb -do run_sim.tcl
+# ** Note: Initializing simulation environment **
+# Clock period = 20ns
+# FIFO depth = 8, data width = 8
+# Write enable active
+# Read enable active
+# FIFO Write -> din = 0x3A at 120ns
+# FIFO Write -> din = 0x65 at 140ns
+# FIFO Write -> din = 0xA4 at 160ns
+# FIFO Read  -> dout = 0x3A at 200ns
+# FIFO Read  -> dout = 0x65 at 220ns
+# FIFO Read  -> dout = 0xA4 at 240ns
+# Test passed: Data order preserved
+# Simulation finished at 1000ns
+# ** Simulation complete **

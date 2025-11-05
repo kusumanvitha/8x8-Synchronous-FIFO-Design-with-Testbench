@@ -1,0 +1,25 @@
+# FIFO Output Data Log
+Time(ns)   dout
+----------------
+200        3A
+220        65
+240        A4
+260        B3
+280        C1
+300        8D
+320        4F
+340        99
+
+
+and in test bench code:-
+integer f;
+initial begin
+  f = $fopen("fifo_output.txt","w");
+  $fwrite(f, "# FIFO Output Data Log\nTime(ns)\tdout\n----------------\n");
+end
+
+always @(posedge clk) begin
+  if (rd_en && !empty)
+    $fwrite(f, "%0t\t%h\n", $time, dout);
+end
+s

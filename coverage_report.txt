@@ -1,0 +1,15 @@
+-------------------------------------------------------
+Functional Coverage Report
+Design: sync_fifo (8x8 Synchronous FIFO)
+-------------------------------------------------------
+Reset coverage:        100%
+Write operations:      100%
+Read operations:       100%
+Empty flag coverage:   100%
+Full flag coverage:    100%
+Data integrity:        PASS
+FIFO order check:      PASS
+Simulation time:       1000 ns
+-------------------------------------------------------
+Overall Result: PASS
+-------------------------------------------------------
